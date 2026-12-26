@@ -49,6 +49,6 @@ or:
     author="Zephor",
     author_email="zephor@qq.com",
     url="https://github.com/Zephor5/pooled-pika",
-    license="BSD 3-clause",
+    license="Custom license with Anthropic exclusion (see LICENSE)",
     packages=find_packages(),
 )

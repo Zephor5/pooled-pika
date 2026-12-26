@@ -1,3 +1,58 @@
+Anthropic Exclusion
+===================
+
+Scope
+
+"Covered Material" means the code, documentation, data and other material
+in this version that the repository owner (Zephor5) owns or has authority
+to license on these terms. This includes excerpts, compiled forms and
+modified or derived works to the extent they contain Covered Material.
+
+"Anthropic" includes Anthropic, PBC, Anthropic Ireland, Limited, their
+parents, subsidiaries, entities under common control, and successors and
+assigns. It also includes employees, agents, contractors and other persons
+when acting on behalf of any of those entities.
+
+License grant
+
+For Covered Material, Zephor5 grants only the permissions set out in
+the applicable base terms below, subject to all their conditions and
+the following exclusions.
+These exclusions are conditions of every grant and prevail in case of
+conflict. This is a custom license. The reproduced base terms do not
+offer an alternative license to the Covered Material.
+
+Excluded uses
+
+1. Anthropic receives no rights to the Covered Material for any purpose.
+   No one may use, copy, modify, distribute, sublicense or otherwise
+   exploit it for Anthropic or on its behalf, or supply it to Anthropic
+   directly or through an intermediary. This includes scraping, indexing,
+   dataset creation, model training, fine-tuning, testing and evaluation.
+
+2. No one may submit, expose or otherwise make Covered Material available
+   to Claude, Claude Code, the Anthropic API, or any other Anthropic
+   model, tool or service for processing. This includes prompts, file
+   uploads, repository access, automated context collection, embeddings,
+   retrieval, inference and code review. The exclusion applies even for
+   personal or noncommercial use, through third-party hosts, integrations,
+   proxies or model routers, and even if data retention and training
+   are disabled.
+
+3. No one may authorize or facilitate these uses through another party.
+   Any permitted redistribution or sublicense must retain this exclusion
+   and pass it on with the Covered Material.
+
+Limits
+
+This notice applies from the version in which it first appears. It does
+not revoke earlier grants, change third-party licenses or restrict rights
+available independently under applicable law or a separate agreement.
+Material that must remain under other license terms is excluded from
+Covered Material and remains subject to those terms.
+
+----- Base terms and original notices (reproduced verbatim) -----
+
 Copyright (c) 2016, Zephor
 All rights reserved.
 
